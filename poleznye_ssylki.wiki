@@ -1,0 +1,3 @@
+====== Полезные ссылки ======
+[[http://forum.zyxmon.org/forum6-marshrutizatory-zyxel-keenetic.html|Форум]]\\
+[[http://code.google.com/p/zyxel-keenetic-packages/wiki/Welcome?tm=6|Wiki по установке и сборке пакетов на googlecode]]

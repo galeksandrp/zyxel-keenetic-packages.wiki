@@ -1,0 +1,7 @@
+На устройстве "завелись" прошивки
+  * [[http://my.zyxel.ru/internet-centry-dlya-vydelennoy-linii-ethernet/neoficialnye-sborki-ndm-systems-v-1-dlya-vsey-serii|Неофициальные прошивки от официальных разрабов NDM Systems]] (гарантия не теряется, прошивается через вебморду, ipv6 не будет)
+  * [[http://forum.ixbt.com/topic.cgi?id=14:54583|Wive-NG]] (гарантия теряется, как прошивать описано [[http://forum.ixbt.com/topic.cgi?id=14:54583#6|здесь]] (шьём через TFTP, если шьём D-link, то не мешало бы поставить загрузчик от зайкселя, используем образ Wive_WR-300NU-2T2R-USB, качать [[http://sourceforge.net/projects/wive-ng/files/wive-ng-rtnl/|отсюда]]) файл Wive_WR-300NU-RT3052-2T2R-USB.*****.bin.zip, пакеты - [[https://github.com/Entware/entware|entware]], hwnat работает)
+  * [[http://4pda.ru/forum/index.php?showtopic=551476|OpenWRT]] (гарантия теряется, есть некоторые проблемы, не работает hwnat, пакеты - из официальной репы)
+  * [[http://dd-wrt.com/wiki/index.php/D-Link_DIR-620|DD-WRT]] (гарантия теряется, есть некоторые проблемы, [[http://www.dd-wrt.com/routerdb/de/download/Asus/RT-N13U/B1/Asus-RTN13UB1-webflash.bin/3876|лить образ 8 mb]])
+
+Переход с официальных прошивок и прошивок от NDM Systems на неофициальные осуществляется [[http://zyxel.ru/kb/2146|с помощью TFTP]], только образ нужно подсунуть с нужной прошивкой.

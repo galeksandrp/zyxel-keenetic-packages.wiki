@@ -1,0 +1,10 @@
+======Мультимедиа пакеты======
+
+Пакеты из категории мультимедиа. Примеры настройки и нюансы.
+
+  * [[udpxy|udpxy: UDP-to-HTTP прокси]] предназначен для преобразования udp-мультикаст трафика IPTV в tcp-юникаст (http) трафик.
+  * [[minidlna|DLNA сервер Minidlna]]
+  * [[mediatomb|DLNA сервер Mediatomb]]
+  * [[xupnpd|DLNA сервер xupnpd]] предназначен, прежде всего, для просмотра IPTV на устройствах, не имеющих поддержки IPTV.
+  * [[stream|Потоковое вещание (icecast, icegenerator, ezstream)]]
+  * [[streamripper|Захват потока (streamripper)]]

@@ -1,0 +1,10 @@
+====== Lighttpd ======
+
+__Установка__
+
+Перед любой установкой выполняем 
+  opkg update
+после этого  
+  opkg install lighttpd
+файл конфигурации сервера находится system/etc/lighttpd/lighttpd.conf
+  
